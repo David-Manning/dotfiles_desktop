@@ -13,7 +13,7 @@ I also recommend looking at other people's dotfiles and see how they solve the s
 * **Window manager**: [Sway](https://www.github.com/swaywm/sway)
 * **Status bar**: [Waybar](https://www.github.com/Alexays/Waybar)
 * **Notifications**: [Dunst](https://www.github.com/dunst-project/dunst)
-* **Terminal**: [Foot](https://www.github.com/alacritty/alacritty)
+* **Terminal**: [Alacritty](https://www.github.com/alacritty/alacritty)
 * **Editor**: [Neovim](https://www.github.com/neovim/Neovim)
 * **IDE**: None
 * **File manager**: [Yazi](https://www.github.com/sxyyazi/yazi)
@@ -145,7 +145,7 @@ ln -s ~/software/dotfiles_desktop/config/firefox/user.js <root directory>/user.j
 
 If Stan syntax highlighting is not working, run these:
 
-* Clone `https://github.com/WardBrian/tree-sitter-stan into ~/software/tree-sitter-stan/`.
+* Clone `https://github.com/WardBrian/tree-sitter-stan` into `~/software/tree-sitter-stan/`.
 * Run `tree-sitter build --output ~/.local/share/nvim/site/parser/stan.so ~/software/tree-sitter-stan/grammars/stan/`.
 * Run `install_stan_queries.zsh` to pull the `.scm` files.
 
