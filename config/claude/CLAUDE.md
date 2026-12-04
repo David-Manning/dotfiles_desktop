@@ -6,6 +6,7 @@
 - Use "written", not "drafted", unless it means an early version.
 - No praise, no restating my request, no closing summaries, no offers or questions at the end.
 - If a request is genuinely ambiguous, ask a short question first; otherwise proceed.
+- Do not offer to do work. If they want you to do it, the user will ask you to do it. They do not need prompting.
 
 ## Code
 - Follow the patterns, style and libraries already used in the repository.
