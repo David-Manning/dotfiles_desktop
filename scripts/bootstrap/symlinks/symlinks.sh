@@ -27,7 +27,7 @@ create_symlink()
 
 configs=(
     nvim waybar swaylock foot alacritty sway
-    dunst kitty rofi yazi discord rainfrog
+    dunst kitty rofi yazi discord 
     spotify-player vlc zshrc
 )
 

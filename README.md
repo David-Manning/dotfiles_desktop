@@ -19,7 +19,6 @@ I also recommend looking at other people's dotfiles and see how they solve the s
 * **File manager**: [Yazi](https://www.github.com/sxyyazi/yazi)
 * **Spotify client**: [spotify_player](https://www.github.com/aome510/spotify-player)
 * **Browser**: Firefox
-* **DB Client**: [Rainfrog](https://github.com/achristmascarl/rainfrog)
 * **CSV Reader**: [csvlens](https://www.github.com/YS-L/csvlens)
 
 ## Screenshots

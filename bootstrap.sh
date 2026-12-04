@@ -49,7 +49,6 @@ bash "$BOOTSTRAP_DIR/cli_tools/claude_code.sh"
 bash "$BOOTSTRAP_DIR/cli_tools/csvlens.sh"
 bash "$BOOTSTRAP_DIR/cli_tools/duckdb.sh"
 bash "$BOOTSTRAP_DIR/cli_tools/file_tools.sh"
-bash "$BOOTSTRAP_DIR/cli_tools/rainfrog.sh"
 
 # Install cloud tools
 bash "$BOOTSTRAP_DIR/cloud/aws_cli.sh"
