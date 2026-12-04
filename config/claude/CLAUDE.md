@@ -14,6 +14,7 @@
   Mention other problems you notice, but do not act on them unasked.
 
 ## Git
+- Run git commands from the working directory. Do not use `git -C`.
 - Do not commit unless I ask. Leave changes uncommitted for me to review.
 - When I ask you to commit, use Conventional Commits prefixes (feat:, fix:, docs:, and so on),
   with a message that says what changed and why.
