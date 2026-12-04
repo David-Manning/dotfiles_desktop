@@ -149,7 +149,7 @@ If Stan syntax highlighting is not working, run these:
 * Run `tree-sitter build --output ~/.local/share/nvim/site/parser/stan.so ~/software/tree-sitter-stan/grammars/stan/`.
 * Run `install_stan_queries.zsh` to pull the `.scm` files.
 
-To install treesitter, run `npm install -g tree-sitter-cli`. On Windows, you will also need to install Visual Studio Build Tools to compile C code.
+To install treesitter, run `npm install -g tree-sitter-cli`.
 
 ## Licence
 
