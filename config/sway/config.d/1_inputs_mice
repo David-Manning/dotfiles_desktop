@@ -1,14 +1,16 @@
+#----------------------------------------------------------
+# SWAY CONFIGURATION - MICE
+#----------------------------------------------------------
 
-input "1133:16468:Logitech_Wireless_Mouse" 
-{
-    pointer_accel -0.5
-    accel_profile flat
-    scroll_factor 0.5
-}
+# Mouse settings
 
+# You can get the names of your inputs by running this in bash: swaymsg -t get_inputs
+
+# My specific mouse uses default acceleration and scroll speed
+# Do not use accel_profile flat with pointer_accel -1 - this stops the pointer moving
 input "13652:64515:CX_2.4G_Receiver_Mouse"
 {
-	pointer_accel -1
-	accel_profile flat
-	scroll_factor 0.5
+    accel_profile adaptive
+    pointer_accel 0
+    scroll_factor 1
 }
