@@ -71,7 +71,7 @@ create_github_repo()
         echo "# $clean_name" > README.md
 
         git add README.md
-        git commit -m "Initial commit: Add README"
+        git commit -m "chore: add README.md"
         git push origin $(git symbolic-ref --short HEAD 2>/dev/null || echo "main")
 
     elif [ -n "$repo_name" ]; then
@@ -79,7 +79,7 @@ create_github_repo()
         default_name=$(echo "$repo_name" | sed 's/[_-]/ /g' | awk '{for(i=1;i<=NF;i++)                   $i=toupper(substr($i,1,1)) tolower(substr($i,2))}1') # Turn titanic_data into Titanic Data (etc)
         echo "# $default_name Project" > README.md
         git add README.md
-        git commit -m "Initial commit: Add README"
+        git commit -m "chore: add README.md"
         git push origin $(git symbolic-ref --short HEAD 2>/dev/null || echo "main")
     fi
 	echo "Repository created and cloned successfully"
