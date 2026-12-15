@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-DOTFILES_DIR="${HOME}/software/dotfiles_desktop"
+DOTFILES_DIR="${HOME}/repos/dotfiles_desktop"
 
 create_symlink()
 {
@@ -27,7 +27,7 @@ create_symlink()
 
 configs=(
     nvim waybar swaylock foot alacritty sway
-    dunst kitty rofi yazi discord 
+    dunst kitty rofi yazi discord
     spotify-player vlc zshrc
 )
 

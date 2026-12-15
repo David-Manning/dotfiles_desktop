@@ -1,4 +1,4 @@
-// ~/software/dotfiles_desktop/firefox/user.js
+// ~/repos/dotfiles_desktop/config/firefox/user.js
 
 // ---------------------------------------------------------
 // Appearance

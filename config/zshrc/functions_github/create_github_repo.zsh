@@ -30,8 +30,8 @@ create_github_repo()
     fi
 
     # Check if destination folder already exists
-    if [ -d ~/projects/"$repo_name" ]; then
-        echo "Warning: Folder ~/projects/$repo_name already exists"
+    if [ -d ~/repos/"$repo_name" ]; then
+        echo "Warning: Folder ~/repos/$repo_name already exists"
         echo "Options:"
         echo "  [r] Remove existing folder and clone fresh"
         echo "  [b] Backup existing folder and clone fresh"
@@ -42,16 +42,16 @@ create_github_repo()
 
         case "$choice" in
             r|R)
-                rm -rf ~/projects/"$repo_name"
+                rm -rf ~/repos/"$repo_name"
                 ;;
              b|B)
                 backup_name="$repo_name.bak.$(date +%Y%m%d%H%M%S)"
-                mv ~/projects/"$repo_name" ~/projects/"$backup_name"
-                echo "Folder backed up to ~/projects/$backup_name"
+                mv ~/repos/"$repo_name" ~/repos/"$backup_name"
+                echo "Folder backed up to ~/repos/$backup_name"
                 ;;
             s|S)
                 echo "Using existing folder"
-                cd ~/projects/"$repo_name" || return 1
+                cd ~/repos/"$repo_name" || return 1
                 return
                 ;;
             *)
@@ -62,9 +62,9 @@ create_github_repo()
     fi
 
     # Clone repo
-    mkdir -p ~/projects
-    git clone "git@github.com:David-Manning/$repo_name.git" ~/projects/"$repo_name"
-    cd ~/projects/"$repo_name" || return 1
+    mkdir -p ~/repos
+    git clone "git@github.com:David-Manning/$repo_name.git" ~/repos/"$repo_name"
+    cd ~/repos/"$repo_name" || return 1
 
     # Create README.md
     if [ "$clean_name" != "" ]; then

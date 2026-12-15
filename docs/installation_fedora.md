@@ -1,6 +1,6 @@
 ## Installation on Fedora
 
-The files are set up in `~/software/dotfiles_desktop/config`
+The files are set up in `~/repos/dotfiles_desktop/config`
 
 ### Install GitHub CLI
 
@@ -44,16 +44,17 @@ Pick a suitable title, add the key as an Authentication Key.
 
 ### Install dotfiles
 
-Create the software directory and clone the repo:
+Create the repos and software directories and clone the repo:
 ```bash
 mkdir -p ~/software
-git clone https://github.com/David-Manning/dotfiles_desktop ~/software/dotfiles_desktop
+mkdir -p ~/repos
+git clone https://github.com/David-Manning/dotfiles_desktop ~/repos/dotfiles_desktop
 ```
 
 Run the bootstrap script:
 
 ```
-cd ~/software/dotfiles_desktop
+cd ~/repos/dotfiles_desktop
 ./bootstrap.sh
 ```
 
@@ -103,6 +104,6 @@ sudo lpoptions -d HLL3230CDW
 3. Link `user.js` into that folder, replacing `<root directory>` with the path you copied:
 
 ```sh
-ln -s ~/software/dotfiles_desktop/config/firefox/user.js <root directory>/user.js
+ln -s ~/repos/dotfiles_desktop/config/firefox/user.js <root directory>/user.js
 ```
 
