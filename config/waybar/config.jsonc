@@ -23,9 +23,9 @@
         "custom/left-arrow-dark",
         "network",
         "pulseaudio",
+        "battery",
         "custom/gpu",
         "custom/cpu",
-        "battery",
         "memory"
     ],
 
