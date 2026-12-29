@@ -36,6 +36,11 @@ source $HOME/.config/zshrc/functions_other/hugo_test.zsh
 source $HOME/.config/zshrc/functions_other/list_files.zsh
 source $HOME/.config/zshrc/functions_other/shutdown_update.zsh
 source $HOME/.config/zshrc/functions_other/source_zsh.zsh
+source $HOME/.config/zshrc/functions_other/check_diskspace.zsh
+
+
+
+
 
 # Source syntax highlighting - MUST be at the bottom
 source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
