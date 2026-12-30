@@ -12,3 +12,6 @@ output * bg ~/.config/sway/wallpapers/Forest.png fill
 # Configure HDMI display resolution
 output HDMI-A-1 resolution 3440x1440 
 
+# Make laptop only use one screen
+bindswitch --reload --locked lid:on output eDP-1 disable
+bindswitch --reload --locked lid:off output eDP-1 enable
